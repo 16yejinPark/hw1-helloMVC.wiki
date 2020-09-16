@@ -1,3 +1,3 @@
-# Welcome to the hw1-helloMVC wiki!
-## Welcome to the hw1-helloMVC wiki!
-### Welcome to the hw1-helloMVC wiki!
+# 기능 설명
+1. 회원가입 기능
+2. 로그인 기능
